@@ -562,7 +562,8 @@ def add():
                 "日付": date,
                 "スロット": slot,
                 "機材": [],
-                "email": session["email"]
+                "email": session["email"],
+                "nickname": session.get("nickname", "未設定")
             })
 
     except Exception as e:
